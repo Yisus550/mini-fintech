@@ -1,0 +1,22 @@
+{
+  "name": "mini-fintech",
+  "version": "0.0.1",
+  "description": "",
+  "author": "Jesus. A. Romero A.",
+  "type": "module",
+  "main": "index.js",
+  "private": true,
+  "workspaces": {
+    "packages": [
+      "apps/*",
+      "packages/*"
+    ]
+  },
+  "scripts": {
+    "dev": "cross-env NODE_ENV=development node apps/api/src/index.js",
+    "build": "cross-env NODE_ENV=production node --loader ts-node/esm apps/api/src/index.js",
+    "test": "echo \"Tests a cargo del usuario\" && exit 0",
+    "lint": "echo \"Lint a cargo del usuario\"",
+    "typecheck": "tsc --noEmit"
+  }
+}
